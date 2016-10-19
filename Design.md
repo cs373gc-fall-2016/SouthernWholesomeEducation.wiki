@@ -1,1 +1,1 @@
-[API Documentation on Apiary](docs.southernwholesomeeducation.apiary.io/#)
+[API Documentation on Apiary](http://http://docs.southernwholesomeeducation.apiary.io/#)
