@@ -6,12 +6,13 @@ Southern Wholesome Education serves to provide information regarding universitie
 Joaquin is a Computer Science major at UT, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities during phase one were setting up the AWS instance, as well as work on DNS, the back-end of S.W.E., and the database models.
 
 ## Brandon Dang
-Michael is a 4th year Computer Science major at UT. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for:
+Brandon is a 4th year Computer Science major at UT. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for:
 
 ## Jiyoung Min
 Jiyoung is a 4th year Computer Science major at UT. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities during phase one includes writing the technical report and writing up the RESTful API for S.W.E.
 
 ## Michael Volk
+Michael is a 4th year Computer Science major at UT, and he will be graduating in May 2017. He is interested in pursuing a career in software engineering with a primary focus on back-end development. He is also a big sports fan, Hook 'em! Michael's major responsibilities during phase one include work on the back-end, database, and data models for S.W.E.
 
 
 ## Matthew Xavier
