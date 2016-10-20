@@ -3,11 +3,23 @@ Southern Wholesome Education serves to provide information regarding universitie
 
 # The team
 ## Joaquin Casaubon
+Joaquin is a Computer Science major at UT, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities during phase one were setting up the AWS instance, as well as work on DNS, the back-end of S.W.E., and the database models.
+
 ## Brandon Dang
+Michael is a 4th year Computer Science major at UT. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for:
+
 ## Jiyoung Min
+Jiyoung is a 4th year Computer Science major at UT. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities during phase one includes writing the technical report and writing up the RESTful API for S.W.E.
+
 ## Michael Volk
+
+
 ## Matthew Xavier
+Matthew is a 4th year Computer Science major at UT. His interests include computer security and back-end development. Some of his major responsibilities during phase one includes setting up the python Flask application and integration with nginx on an AWS instance.
+
 ## Laura Yu
+Laura is a 4th year MIS/CS major at UT. She likes pizza and is always open to learning new things. Laura was responsible for a majority of the front-end for S.W.E. during phase one- this included a lot of HTML work and Bootstrap integration, as well as general UI.
+
 
 ## Project Leads
 * Phase One: Brandon Dang
