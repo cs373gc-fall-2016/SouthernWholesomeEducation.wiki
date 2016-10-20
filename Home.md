@@ -3,23 +3,23 @@ Southern Wholesome Education serves to provide information regarding universitie
 
 # The team
 ## Joaquin Casaubon
-Joaquin is a Computer Science major at UT, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities during phase one were setting up the AWS instance, as well as work on DNS, the back-end of S.W.E., and the database models.
+Joaquin is a Computer Science major at the University of Texas at Austin, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities during phase one were setting up the AWS instance, as well as work on DNS, the back-end of Southern Wholesome Education., and the database models.
 
 ## Brandon Dang
-Brandon is a 4th year Computer Science major at UT. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for:
+Brandon is a 4th year Computer Science major at the University of Texas at Austin. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for:
 
 ## Jiyoung Min
-Jiyoung is a 4th year Computer Science major at UT. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities during phase one includes writing the technical report and writing up the RESTful API for S.W.E.
+Jiyoung is a 4th year Computer Science major at the University of Texas at Austin. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities during phase one includes writing the technical report and writing up the RESTful API for Southern Wholesome Education.
 
 ## Michael Volk
-Michael is a 4th year Computer Science major at UT, and he will be graduating in May 2017. He is interested in pursuing a career in software engineering with a primary focus on back-end development. He is also a big sports fan, Hook 'em! Michael's major responsibilities during phase one include work on the back-end, database, and data models for S.W.E.
+Michael is a 4th year Computer Science major at the University of Texas at Austin, and he will be graduating in May 2017. He is interested in pursuing a career in software engineering with a primary focus on back-end development. He is also a big sports fan, Hook 'em! Michael's major responsibilities during phase one include work on the back-end, database, and data models for S.W.E.
 
 
 ## Matthew Xavier
-Matthew is a 4th year Computer Science major at UT. His interests include computer security and back-end development. Some of his major responsibilities during phase one includes setting up the python Flask application and integration with nginx on an AWS instance.
+Matthew is a 4th year Computer Science major at the University of Texas at Austin. His interests include computer security and back-end development. Some of his major responsibilities during phase one includes setting up the python Flask application and integration with nginx on an Amazon Web Services instance.
 
 ## Laura Yu
-Laura is a 4th year MIS/CS major at UT. She likes pizza and is always open to learning new things. Laura was responsible for a majority of the front-end for S.W.E. during phase one- this included a lot of HTML work and Bootstrap integration, as well as general UI.
+Laura is a 4th year MIS/CS major at the University of Texas at Austin. She likes pizza and is always open to learning new things. Laura was responsible for a majority of the front-end for Southern Wholesome Education during phase one- this included a lot of HTML work and Bootstrap integration, as well as work on UI.
 
 
 ## Project Leads
