@@ -24,3 +24,5 @@ Laura is a 4th year MIS/CS major at the University of Texas at Austin. She likes
 
 ## Project Leads
 * Phase One: Brandon Dang
+* Phase Two: Joaquin Casaubon
+* Phase Three: Matthew Xavier
