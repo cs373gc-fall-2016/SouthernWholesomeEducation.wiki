@@ -9,7 +9,7 @@ Joaquin is a Computer Science major at the University of Texas at Austin, and he
 Brandon is a 4th year Computer Science major at the University of Texas at Austin. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for front-end work, back-end work, setting up the database, designing the database models, and designing the UML.
 
 ## Jiyoung Min
-Jiyoung is a 4th year Computer Science major at the University of Texas at Austin. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities during phase one includes writing the technical report and writing up the RESTful API for Southern Wholesome Education.
+Jiyoung is a 4th year Computer Science major at the University of Texas at Austin. She does not enjoy Javascript, and she enjoys back-end development, bouldering, and playing the violin. Her major responsibilities included writing the technical report, setting up the RESTful API, working on pagination and sorting, and ensuring the search page was functional.
 
 ## Michael Volk
 Michael is a 4th year Computer Science major at the University of Texas at Austin, and he will be graduating in May 2017. He is interested in pursuing a career in software engineering with a primary focus on back-end development. He is also a big sports fan, Hook 'em! Michael's major responsibilities included work on the back-end, database, and data models for Southern Wholesome Education.
