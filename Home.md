@@ -19,7 +19,7 @@ Michael is a 4th year Computer Science major at the University of Texas at Austi
 Matthew is a 4th year Computer Science major at the University of Texas at Austin. His interests include computer security and back-end development. Some of his major responsibilities included setting up the python Flask application, integration with nginx on an Amazon Web Services instance, installing and configuring postgresql, and setting up the search features on the website. He was also the project lead on phase Three.
 
 ## Laura Yu
-Laura is a 4th year MIS/CS major at the University of Texas at Austin. She likes pizza and is always open to learning new things. She is interested in security and front-end development. Laura was responsible for a majority of the front-end for Southern Wholesome Education which included a lot of HTML work and Bootstrap integration, as well as work on UI.
+Laura is a 4th year MIS/CS major at the University of Texas at Austin. She likes pizza and is always open to learning new things. She is interested in security and front-end development. Laura was responsible for a majority of the front-end for Southern Wholesome Education which included a lot of HTML work and Bootstrap integration, as well as work on UI including visualization of opensourcery.me data.
 
 
 ## Project Leads
