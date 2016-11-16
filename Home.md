@@ -3,7 +3,7 @@ Southern Wholesome Education serves to provide information regarding universitie
 
 # The team
 ## Joaquin Casaubon
-Joaquin is a Computer Science major at the University of Texas at Austin, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities during phase one were setting up the AWS instance, as well as work on DNS, the back-end of Southern Wholesome Education., and the database models.
+Joaquin is a Computer Science major at the University of Texas at Austin, and he will be graduating in December 2016. He is particularly interested in software engineering with a focus on back-end development. His major responsibilities included setting up the AWS instances, setting up DNS records, design of database models, working with department of education API, and visualizing opensourcery.me data. He was also the project lead on phase two.
 
 ## Brandon Dang
 Brandon is a 4th year Computer Science major at the University of Texas at Austin. He enjoys front-end development and has an interest in machine learning. Along with being the project lead during phase one, Brandon was also responsible for front-end work, back-end work, setting up the database, designing the database models, and designing the UML.
